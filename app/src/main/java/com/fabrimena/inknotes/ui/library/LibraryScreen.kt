@@ -441,7 +441,8 @@ private fun DocumentCard(
         document.id,
         document.updatedAt,
     ) {
-        if (value == null) value = cache.load(document.id, document.updatedAt)
+        // load() devuelve la miniatura del caché si ya estaba, así que no vuelve a leer el archivo.
+        value = cache.load(document.id, document.updatedAt)
     }
 
     Box(modifier = modifier) {
