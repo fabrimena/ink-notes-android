@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carpeta que el FileProvider comparte: solo los PDFs exportados para compartir. -->
+<paths>
+    <cache-path name="exports" path="exports/" />
+</paths>

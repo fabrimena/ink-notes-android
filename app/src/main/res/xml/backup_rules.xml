@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Respaldo automático para Android 11 o anterior: la base de datos y la tinta de las páginas.
+    Los PDFs quedan fuera porque pueden pasar del límite de 25 MB del respaldo.
+-->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="file" path="ink/" />
+</full-backup-content>
