@@ -50,7 +50,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -436,13 +435,11 @@ private fun DocumentCard(
     var menuOpen by remember { mutableStateOf(false) }
     val shape = RoundedCornerShape(14.dp)
     val cache = appContainer().thumbnailCache
-    val thumbnail by produceState<ImageBitmap?>(
-        initialValue = cache.cached(document.id, document.updatedAt),
-        document.id,
-        document.updatedAt,
-    ) {
-        // load() devuelve la miniatura del caché si ya estaba, así que no vuelve a leer el archivo.
-        value = cache.load(document.id, document.updatedAt)
+    var thumbnail by remember(document.id, document.updatedAt) {
+        mutableStateOf<ImageBitmap?>(cache.cached(document.id, document.updatedAt))
+    }
+    LaunchedEffect(document.id, document.updatedAt) {
+        if (thumbnail == null) thumbnail = cache.load(document.id, document.updatedAt)
     }
 
     Box(modifier = modifier) {
