@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ink Notes</string>
+
+    <!-- Acciones generales -->
+    <string name="action_back">Volver</string>
+    <string name="action_more">Más opciones</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_create">Crear</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_rename">Cambiar nombre</string>
+    <string name="action_move">Mover</string>
+    <string name="action_done">Listo</string>
+    <string name="action_duplicate">Duplicar</string>
+    <string name="dialog_delete_message">Esta acción no se puede deshacer.</string>
+
+    <!-- Biblioteca -->
+    <string name="library_title">Biblioteca</string>
+    <string name="library_empty">La biblioteca está vacía.\nCrea una carpeta o un cuaderno, o importa un PDF para empezar.</string>
+    <string name="folder_empty">Esta carpeta está vacía.\nCrea un cuaderno o importa un PDF aquí.</string>
+    <string name="section_folders">Carpetas</string>
+    <string name="section_documents">Cuadernos y PDFs</string>
+    <string name="action_new_folder">Carpeta</string>
+    <string name="action_new_notebook">Cuaderno</string>
+    <string name="action_import_pdf">Importar PDF</string>
+    <string name="kind_pdf">PDF</string>
+    <string name="kind_notebook">Cuaderno</string>
+    <string name="default_notebook_title">Cuaderno nuevo</string>
+    <string name="dialog_new_folder">Nueva carpeta</string>
+    <string name="dialog_new_notebook">Nuevo cuaderno</string>
+    <string name="dialog_rename_folder">Cambiar nombre de la carpeta</string>
+    <string name="dialog_rename_document">Cambiar nombre</string>
+    <string name="dialog_move">Mover a…</string>
+    <string name="move_current">(actual)</string>
+    <string name="move_invalid">Una carpeta no se puede mover dentro de sí misma.</string>
+    <string name="dialog_delete_folder">¿Eliminar «%1$s»?</string>
+    <string name="dialog_delete_folder_message">Se eliminarán también todas sus subcarpetas, cuadernos y PDFs. Esta acción no se puede deshacer.</string>
+    <string name="dialog_delete_document">¿Eliminar «%1$s»?</string>
+    <string name="import_failed">No se pudo abrir el PDF. Puede estar dañado o protegido con contraseña.</string>
+    <string name="template_label">Tipo de hoja</string>
+    <string name="template_blank">En blanco</string>
+    <string name="template_lined">Rayada</string>
+    <string name="template_grid">Cuadriculada</string>
+    <string name="template_dots">Punteada</string>
+
+    <plurals name="folder_items">
+        <item quantity="one">%1$d elemento</item>
+        <item quantity="other">%1$d elementos</item>
+    </plurals>
+    <plurals name="page_count">
+        <item quantity="one">%1$d página</item>
+        <item quantity="other">%1$d páginas</item>
+    </plurals>
+
+    <!-- Editor -->
+    <string name="document_missing">Este documento ya no existe.</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_redo">Rehacer</string>
+    <string name="action_add_page">Agregar página</string>
+    <string name="action_more_colors">Más colores</string>
+    <string name="page_indicator">%1$d / %2$d</string>
+    <string name="menu_add_page">Insertar página en blanco</string>
+    <string name="menu_page_template">Tipo de hoja de esta página</string>
+    <string name="menu_delete_page">Eliminar esta página</string>
+    <string name="menu_export_pdf">Exportar PDF…</string>
+    <string name="menu_share_pdf">Compartir PDF</string>
+    <string name="menu_finger_drawing">Dibujar con el dedo</string>
+    <string name="menu_pressure">Sensibilidad a la presión</string>
+    <string name="menu_rename">Cambiar nombre</string>
+    <string name="dialog_delete_page">¿Eliminar la página %1$d?</string>
+    <string name="page_delete_last">El documento necesita al menos una página.</string>
+    <string name="template_pdf_page">Las páginas de un PDF usan el PDF como fondo. Inserta una página en blanco para elegir un tipo de hoja.</string>
+    <string name="export_done">PDF exportado.</string>
+    <string name="export_failed">No se pudo exportar el PDF.</string>
+    <string name="share_unavailable">No hay apps para compartir el PDF.</string>
+
+    <!-- Herramientas -->
+    <string name="tool_pen">Pluma</string>
+    <string name="tool_highlighter">Marcador</string>
+    <string name="tool_eraser">Borrador</string>
+    <string name="tool_select">Seleccionar</string>
+    <string name="size_label">Grosor</string>
+    <string name="eraser_size_label">Tamaño</string>
+    <string name="select_hint">Rodea lo que quieras mover o toca una figura</string>
+    <string name="colors_pen">Colores de la pluma</string>
+    <string name="colors_highlighter">Colores del marcador</string>
+    <string name="shape_line">Línea</string>
+    <string name="shape_arrow">Flecha</string>
+    <string name="shape_rectangle">Rectángulo</string>
+    <string name="shape_ellipse">Elipse</string>
+    <string name="shape_triangle">Triángulo</string>
+    <string name="shape_axes">Plano cartesiano</string>
+    <string name="shape_axes_quadrant">Primer cuadrante</string>
+    <string name="axes_options">Planos cartesianos</string>
+    <string name="axes_grid">Cuadrícula</string>
+    <string name="axes_labels">Números y nombres de los ejes</string>
+</resources>
