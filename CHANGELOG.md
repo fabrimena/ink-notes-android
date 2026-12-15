@@ -7,6 +7,8 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 
 ## [Sin publicar]
 
+## [1.0.0] - 2026-12-15
+
 ### Agregado
 
 - Biblioteca con carpetas anidadas, cuadernos y PDFs; renombrar, mover y eliminar, con miniaturas.
@@ -27,4 +29,5 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 - Integración continua con lint, pruebas unitarias y APK de debug.
 - Compilación automática del APK firmado al publicar un release, que queda adjunto al release.
 
-[Sin publicar]: https://github.com/fabrimena/ink-notes-android/commits/develop
+[Sin publicar]: https://github.com/fabrimena/ink-notes-android/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/fabrimena/ink-notes-android/releases/tag/v1.0.0
